@@ -9,7 +9,7 @@
  * セーフティスポーンおよび上枠スポーナーゲージ進捗管理を担うモジュール
  */
 
-import Matter from 'https://esm.sh/matter-js';
+import Matter from '/sobosuba/vendor/matter.js?v=7';
 import { GAME_WIDTH, CONTAINER, FLOAT_BAR } from '/sobosuba/constants.js?v=7';
 import {
     createSoftBodyJelly,

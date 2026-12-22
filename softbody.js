@@ -16,7 +16,7 @@
  * ESM経由でMatter.jsを直接読み込み、起動エラーを防ぎます。
  */
 
-import Matter from 'https://esm.sh/matter-js';
+import Matter from '/sobosuba/vendor/matter.js?v=7';
 import { PHYSICS, JELLY_CONFIG, FLOAT_BAR, EFFECTS, COLLISION_CATEGORY } from '/sobosuba/constants.js?v=7';
 import { clampPointToContainer } from '/sobosuba/physics.js?v=7';
 import { solveAntiOverlap } from '/sobosuba/overlap_solver.js?v=7';

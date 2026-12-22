@@ -13,7 +13,7 @@
  * GCスパイク（画面カクつき）を防ぐため、配列再代入を禁止しインプレース更新を徹底します。
  */
 
-import Matter from 'https://esm.sh/matter-js';
+import Matter from '/sobosuba/vendor/matter.js?v=7';
 import { GAME_WIDTH, GAME_HEIGHT, CONTAINER, JELLY_CONFIG, PHYSICS, FLOAT_BAR, EFFECTS, SCORE } from '/sobosuba/constants.js?v=7';
 import { clampPointToContainer } from '/sobosuba/physics.js?v=7';
 import { createSoftBodyJelly, getSoftBodyCentroid, getCapsuleHalfExtentsForValue } from '/sobosuba/softbody.js?v=7';

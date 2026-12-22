@@ -13,7 +13,7 @@
  * GRAVITYスコア送信、および描画ループを統合・管理します。
  */
 
-import Matter from 'https://esm.sh/matter-js';
+import Matter from '/sobosuba/vendor/matter.js?v=7';
 import { GAME_WIDTH, GAME_HEIGHT, UI, BUMPER, FLOAT_BAR } from '/sobosuba/constants.js?v=7';
 import { initPhysics, stepPhysics, updateBumpers, leftBumper, rightBumper } from '/sobosuba/physics.js?v=7';
 import { updateSoftBodies } from '/sobosuba/softbody.js?v=7';

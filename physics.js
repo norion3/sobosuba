@@ -10,10 +10,10 @@
  * ゲームオーバー条件となる「左右のサイド判定ボタン（バンパースイッチ）」を構築・制御するモジュール
  * 
  * GRAVITY起動エラーを根絶するため、HTMLの<script>タグ依存を排除し、
- * CDN（esm.sh）経由でMatter.jsを直接ESModuleとしてインポートします。
+ * Matter.jsはリポジトリ内の vendor/matter.js（v0.20.0）からESModuleとしてインポートします（CDN依存を排除）。
  */
 
-import Matter from 'https://esm.sh/matter-js';
+import Matter from '/sobosuba/vendor/matter.js?v=7';
 import { GAME_WIDTH, GAME_HEIGHT, WALL_THICKNESS, BUMPER, PHYSICS, CONTAINER, COLLISION_CATEGORY } from '/sobosuba/constants.js?v=7';
 
 // Matter.jsのモジュールエイリアス
