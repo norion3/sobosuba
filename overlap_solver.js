@@ -10,7 +10,7 @@
  * 双方最近傍エッジ外向き対称分散排斥により、中空ビーズリング同士のめり込み・重なり固定および局所的な突起奇形を物理的に解消します。
  */
 
-import Matter from 'https://esm.sh/matter-js';
+import Matter from '/sobosuba/vendor/matter.js?v=7';
 import { PHYSICS } from '/sobosuba/constants.js?v=7';
 import { clampPointToContainer } from '/sobosuba/physics.js?v=7';
 

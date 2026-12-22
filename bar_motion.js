@@ -11,7 +11,7 @@
  * 依存深度の増加や実行時オーバーヘッドを一切発生させずに保守性を高めます。
  */
 
-import Matter from 'https://esm.sh/matter-js';
+import Matter from '/sobosuba/vendor/matter.js?v=7';
 import { GAME_WIDTH, PHYSICS, JELLY_CONFIG, FLOAT_BAR, CONTAINER, COLLISION_CATEGORY } from '/sobosuba/constants.js?v=7';
 import { clampPointToContainer } from '/sobosuba/physics.js?v=7';
 

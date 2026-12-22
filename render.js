@@ -10,7 +10,7 @@
  * ベジェ曲線で結ぶことで、隙間なく密着して液体のように美しく変形する本家sobosuba風のスライムを表現します。
  */
 
-import Matter from 'https://esm.sh/matter-js';
+import Matter from '/sobosuba/vendor/matter.js?v=7';
 import { GAME_WIDTH, GAME_HEIGHT, ACTIVE_THEME, JELLY_CONFIG, EFFECTS, CONTAINER, PHYSICS, FLOAT_BAR } from '/sobosuba/constants.js?v=7';
 import { isPointInsidePolygon } from '/sobosuba/overlap_solver.js?v=7';
 
